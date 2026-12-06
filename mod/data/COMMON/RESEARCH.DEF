@@ -1423,3 +1423,12 @@ Item(148) {
     Time(20)
     Level(7)
 }
+
+; Laser mk.2
+Item(149) {
+    Flags(UpgradeItem)
+    Data(28)
+    Group(Upgrades)
+    Time(25)
+    Level(8)
+}

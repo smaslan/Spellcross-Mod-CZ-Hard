@@ -41,6 +41,7 @@ class PATH
 	MOD_TEXTS=%DMOD%\TEXTS;
 	MOD_RESEARCH=%DMOD%\RESEARCH;
 	MOD_SAMPLES=%DMOD%\SAMPLES;
+	MOD_SAMPLES_UNITS=%DMOD%\SAMPLES_UNITS;
 	MOD_MUSIC=%DMOD%\MUSIC;
 	MOD_SPEAKER=%DMOD%\SPEAKER;
 	MOD_INFO=%DMOD%\INFO;
@@ -158,6 +159,8 @@ class COMMON.FS
 	// convert data format for CZ engine
 	if(%VER% == "CZE") convert(CZE);
 
+	//unitsmoonwalk();
+
         // generate title screen
         VERSTR="V1.21";
 	CZ_TITLE="MOD: Konverze CZ dat do EN enginu, zvysena obtiznost by Stanislav Maslan, %VERSTR%, 7.10.2026";
@@ -217,6 +220,7 @@ class SAMPLES.FS
 	replace=1;          // overwrite existing	
 	add(%SAMPLES%);     // add all original game data	
 	add(%MOD_SAMPLES%); // add all mod data
+	add(%MOD_SAMPLES_UNITS%); // add units samples
 
 	if(%YYYYMMDD% == 20260401) copy(%MOD_SAMPLES%,8-RICKRO,8-ZVUK4); // troll
 }

@@ -194,3 +194,19 @@
 ;[47] - Sniper
 8-OHIT3
 8-OHIT2
+
+;[48] - Doom Cyberdemon
+8-CYB_HI
+8-CYB_DE
+
+;[49] - Doom Pinky
+8-PIN_HI
+8-PIN_DE
+
+;[50] - Doom Imp
+8-IMP_HI
+8-IMP_DE
+
+;[51] - Terminator
+8-TER_HI
+8-TER_DE

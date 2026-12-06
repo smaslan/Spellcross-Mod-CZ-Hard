@@ -330,10 +330,23 @@ Upgrade(26) {
 ;
 Upgrade(27) {
     Defence(-1)
-    Move(-1)
     Attack(3)
     SuitableTypes(9,34)
     Flags(Weapon)
     UpgradeTime(3)
     UpgradePrice(100)
+}
+
+;
+; WEAPON - Laser mk.2
+;
+Upgrade(28) {
+    Defence(-2)
+    Move(-2)
+    Attack(4)
+    Range(1)
+    SuitableTypes(33)
+    Flags(Weapon)
+    UpgradeTime(4)
+    UpgradePrice(150)
 }
