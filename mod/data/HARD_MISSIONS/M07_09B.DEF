@@ -55,6 +55,14 @@ MissionData {
     AddSpecialEvent(SeePlace,1409,4,100%)
     AddSpecialEvent(SeePlace,1326,5,100%)
     AddSpecialEvent(SeePlace,1124,6,100%)
+    AddMissionObjective(DestroyObject,1022,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1024,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1026,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1028,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1422,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1424,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1426,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1428,Zni‡it rameno port lu)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(546,496,446,445,444,495,545,596,646,746)
     AddStartSquare(696,645,595,544,494,543,594,644,695,745)
@@ -127,8 +135,8 @@ EventData(6) {
 
 MissionParameters {
     Time(t)
-    MissionText(T07_09A)
-    MissionStartText(T07_09A.S)
-    MissionEndOKText(T07_09A.OK)
-    MissionEndBadText(T07_09A.BAD)
+    MissionText(T07_09B)
+    MissionStartText(T07_09B.S)
+    MissionEndOKText(T07_09B.OK)
+    MissionEndBadText(T07_09B.BAD)
 }

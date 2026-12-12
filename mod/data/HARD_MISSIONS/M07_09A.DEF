@@ -67,6 +67,14 @@ MissionData {
     AddSpecialEvent(SeePlace,2076,14,100%)
     AddSpecialEvent(SeePlace,1217,15,100%)
     AddSpecialEvent(SeePlace,475,16,100%)
+    AddMissionObjective(DestroyObject,1022,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1024,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1026,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1028,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1428,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1426,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1424,Zni‡it rameno port lu)
+    AddMissionObjective(DestroyObject,1422,Zni‡it rameno port lu)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(3303,3353,3354,3402,3403,3404,3452,3453,3454,3455)
     AddStartSquare(3501,3502,3503,3504,3505,3552,3553,3554,3555,3556)
@@ -266,7 +274,7 @@ EventData(14) {
     ;Mechanical Tower
     AddSpecialUnit(EnemyUnit,53,2077,01,10,-),Randomize(off)
     ;Golem
-    AddSpecialUnit(EnemyUnit,44,2025,01,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,44,1975,01,10,-),Randomize(off)
     ;Golem
     AddSpecialUnit(EnemyUnit,44,2076,01,10,-),Randomize(off)
     ;Golem

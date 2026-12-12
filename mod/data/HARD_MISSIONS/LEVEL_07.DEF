@@ -325,5 +325,5 @@ Event(14) {
 
 Event(15) {
     ;jednoducha verze mise 9 kdyz k ni dojdeme vrchem
-    ChangeMission(9,M07_09B)
+    ChangeMission(9,m07_09b)
 }

@@ -53,6 +53,7 @@ MissionData {
     AddUnit(99,56,751,12,10,WaitForContact,-),Randomize(auto)
     AddSpecialEvent(MissionStart,1,100%)
     AddSpecialEvent(SeePlace,1107,2,100%)
+    AddSpecialEvent(SeePlace,1461,3,100%)
     AddMissionObjective(TransportUnit,48,P©epravit konvoj)
     AddMissionObjective(TransportUnit,49,P©epravit konvoj)
     AddStartSquare(1643,1682,1683,1722,1723,1724,1761,1762,1763,1764)
@@ -92,6 +93,30 @@ EventData(2) {
     AddSpecialUnit(EnemyUnit,59,636,12,10,-),Randomize(off)
     ;Sonic Cannon
     AddSpecialUnit(EnemyUnit,59,596,12,10,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,1461,3,100%):
+EventData(3) {
+    ;Baloon
+    AddSpecialUnit(EnemyUnit,52,1954,09,10,-),Randomize(off)
+    ;Baloon
+    AddSpecialUnit(EnemyUnit,52,1995,09,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,1915,09,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,1955,09,10,-),Randomize(off)
+    ;Golem
+    AddSpecialUnit(EnemyUnit,44,1875,09,10,-),Randomize(off)
+    ;Mech. Mamooth
+    AddSpecialUnit(EnemyUnit,54,1916,09,10,-),Randomize(off)
+    ;Golem
+    AddSpecialUnit(EnemyUnit,44,1836,09,10,-),Randomize(off)
+    ;Wizard
+    AddSpecialUnit(EnemyUnit,68,1876,09,1,-),Randomize(off)
+    ;Baloon
+    AddSpecialUnit(EnemyUnit,52,1796,09,10,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,1995,09,20,-),Randomize(off)
 }
 
 MissionParameters {

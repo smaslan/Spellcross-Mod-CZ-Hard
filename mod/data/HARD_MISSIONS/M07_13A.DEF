@@ -46,7 +46,7 @@ MissionData {
     AddUnit(93,71,2668,1,1,WaitForContact,-),Randomize(off)
     AddUnit(94,71,999,1,1,WaitForContact,-),Randomize(off)
     AddUnit(95,71,4411,1,1,NormalUnit,-),Randomize(off)
-    AddSpecialEvent(SeePlace,1766,1,100%)
+    AddSpecialEvent(SeePlace,1705,1,100%)
     AddSpecialEvent(SeePlace,3741,2,100%)
     AddSpecialEvent(SeePlace,819,3,100%)
     AddSpecialEvent(SeePlace,2668,4,100%)
@@ -73,7 +73,7 @@ MissionData {
     AddStartSquare(4433,4434,4493,4553)
 }
 
-;AddSpecialEvent(SeePlace,1766,1,100%):
+;AddSpecialEvent(SeePlace,1705,1,100%):
 EventData(1) {
     ;Elven masters
     AddSpecialUnit(EnemyUnit,58,484,12,10,-),Randomize(off)
@@ -82,11 +82,11 @@ EventData(1) {
     ;Elven masters
     AddSpecialUnit(EnemyUnit,58,603,12,10,-),Randomize(off)
     ;Mechanical Tower
+    AddSpecialUnit(EnemyUnit,53,906,12,10,-),Randomize(off)
+    ;Mechanical Tower
     AddSpecialUnit(EnemyUnit,53,1142,12,10,-),Randomize(off)
     ;Mechanical Tower
-    AddSpecialUnit(EnemyUnit,53,1262,12,10,-),Randomize(off)
-    ;Mechanical Tower
-    AddSpecialUnit(EnemyUnit,53,1202,12,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,53,1082,12,10,-),Randomize(off)
     ;Hell Cavalry
     AddSpecialUnit(EnemyUnit,62,723,12,20,-),Randomize(off)
     ;Mech. Mamooth
@@ -150,7 +150,7 @@ EventData(4) {
     ;Ballista
     AddSpecialUnit(EnemyUnit,56,1382,12,10,-),Randomize(off)
     ;Ballista
-    AddSpecialUnit(EnemyUnit,56,961,12,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,56,1143,12,10,-),Randomize(off)
     ;Golem
     AddSpecialUnit(EnemyUnit,44,1324,12,10,-),Randomize(off)
     ;Wizard
@@ -158,9 +158,9 @@ EventData(4) {
     ;Golem
     AddSpecialUnit(EnemyUnit,44,1322,12,10,-),Randomize(off)
     ;Golem
-    AddSpecialUnit(EnemyUnit,44,1022,12,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,44,965,12,10,-),Randomize(off)
     ;Mech. Mamooth
-    AddSpecialUnit(EnemyUnit,54,1081,12,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,54,905,12,10,-),Randomize(off)
 }
 
 ;AddSpecialEvent(SeePlace,2645,5,100%):
