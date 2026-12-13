@@ -52,7 +52,7 @@ class PATH
 	version(ENG);
 
 	// limit to EXE version(s)
-	minexeversion("English (HonzaQ patch V1.0)");
+	minexeversion("English (HonzaQ patch V1.30)");
 
 	// options
 	option(HARD,Missions,0,1,1,{Normal;Hard});
