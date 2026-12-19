@@ -13,42 +13,46 @@ MissionData {
     AddUnit(60,40,558,12,100,WaitForContact,-),Randomize(off)
     AddUnit(61,40,589,12,100,WaitForContact,-),Randomize(off)
     AddUnit(62,67,436,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(63,67,497,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(64,42,706,12,100,NormalUnit,-),Randomize(off)
-    AddUnit(65,42,736,12,100,NormalUnit,-),Randomize(off)
-    AddUnit(66,45,767,12,20,NormalUnit,-),Randomize(off)
-    AddUnit(67,45,797,12,20,NormalUnit,-),Randomize(off)
-    AddUnit(68,45,828,12,20,NormalUnit,-),Randomize(off)
-    AddUnit(69,42,858,12,100,NormalUnit,-),Randomize(off)
-    AddUnit(70,42,889,12,100,NormalUnit,-),Randomize(off)
-    AddUnit(71,45,768,10,20,NormalUnit,-),Randomize(off)
+    AddUnit(63,67,556,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(64,42,765,12,100,NormalUnit,-),Randomize(off)
+    AddUnit(65,42,795,12,100,NormalUnit,-),Randomize(off)
+    AddUnit(66,45,796,12,20,NormalUnit,-),Randomize(off)
+    AddUnit(67,45,827,12,20,NormalUnit,-),Randomize(off)
+    AddUnit(68,45,857,12,20,NormalUnit,-),Randomize(off)
+    AddUnit(69,42,917,12,100,NormalUnit,-),Randomize(off)
+    AddUnit(70,42,948,12,100,NormalUnit,-),Randomize(off)
+    AddUnit(71,65,797,12,1,NormalUnit,-),Randomize(off)
     AddUnit(72,63,371,12,10,WaitForContact,-),Randomize(off)
     AddUnit(73,63,341,12,10,WaitForContact,-),Randomize(off)
     AddUnit(74,63,310,12,10,WaitForContact,-),Randomize(off)
     AddUnit(75,63,281,12,10,WaitForContact,-),Randomize(off)
     AddUnit(76,63,280,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(77,40,985,12,100,WaitForContact,-),Randomize(off)
-    AddUnit(78,40,925,12,100,WaitForContact,-),Randomize(off)
-    AddUnit(79,40,865,12,100,WaitForContact,-),Randomize(off)
-    AddUnit(80,44,956,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(81,44,896,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(82,67,467,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(83,67,619,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(84,67,650,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(85,67,680,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(86,44,866,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(87,44,986,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(88,44,926,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(89,67,1374,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(90,67,1403,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(91,67,1404,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(92,52,620,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(93,52,651,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(94,52,437,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(95,52,468,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(96,67,1434,1,1,WaitForContact,-),Randomize(off)
-    AddUnit(97,67,529,1,1,WaitForContact,-),Randomize(off)
-    AddSpecialEvent(SeePlace,926,1,100%)
+    AddUnit(77,40,983,12,100,WaitForContact,-),Randomize(off)
+    AddUnit(78,40,954,12,100,WaitForContact,-),Randomize(off)
+    AddUnit(79,44,984,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(80,44,924,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(81,67,495,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(82,67,678,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(83,67,739,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(84,67,680,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(85,44,1014,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(86,44,1015,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(87,44,955,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(88,63,1374,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(89,67,1403,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(90,62,1313,12,20,WaitForContact,-),Randomize(off)
+    AddUnit(91,52,620,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(92,52,651,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(93,52,437,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(94,52,468,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(95,67,1342,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(96,67,617,1,1,WaitForContact,-),Randomize(off)
+    AddUnit(97,70,559,1,1,WaitForContact,-),Randomize(off)
+    AddUnit(98,70,498,1,1,WaitForContact,-),Randomize(off)
+    AddSpecialEvent(SeePlace,956,1,100%)
+    AddSpecialEvent(SeePlace,709,2,100%)
+    AddSpecialEvent(OnKill,52,3,103%) ;103%: 100% probability with delayed trigger by 3 turns
+    AddSpecialEvent(OnKill,50,4,103%) ;103%: 100% probability with delayed trigger by 3 turns
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(1413,1442,1443,1472,1474,1501,1502,1503,1504,1532)
     AddStartSquare(1533,1534,1535,1561,1562,1563,1564,1565,1592,1593)
@@ -58,10 +62,52 @@ MissionData {
     AddStartSquare(1744,1745,1746)
 }
 
-;AddSpecialEvent(SeePlace,926,1,100%):
+;AddSpecialEvent(SeePlace,956,1,100%):
 EventData(1) {
     ;MLRS
     AddSpecialUnit(MissionUnit,28,302,12,10,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,709,2,100%):
+EventData(2) {
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,470,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,440,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,411,01,1,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,439,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,410,01,20,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,380,01,1,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,379,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,409,01,20,-),Randomize(off)
+}
+
+;AddSpecialEvent(OnKill,52,3,103%) ;103%: 100% probability with delayed trigger by 3 turns:
+EventData(3) {
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,865,12,1,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,836,12,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,896,12,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,866,12,20,-),Randomize(off)
+}
+
+;AddSpecialEvent(OnKill,50,4,103%) ;103%: 100% probability with delayed trigger by 3 turns:
+EventData(4) {
+    ;Mech. Mamooth
+    AddSpecialUnit(EnemyUnit,54,325,12,10,-),Randomize(off)
+    ;Anti-tank Orcs (light)
+    AddSpecialUnit(EnemyUnit,40,295,12,100,-),Randomize(off)
+    ;Anti-tank Orcs (light)
+    AddSpecialUnit(EnemyUnit,40,356,12,100,-),Randomize(off)
 }
 
 MissionParameters {

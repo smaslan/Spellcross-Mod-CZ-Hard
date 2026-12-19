@@ -20,16 +20,16 @@ MissionData {
     AddUnit(67,62,1859,12,20,WaitForContact,-),Randomize(off)
     AddUnit(68,62,654,12,20,WaitForContact,-),Randomize(off)
     AddUnit(69,62,587,12,20,WaitForContact,-),Randomize(off)
-    AddUnit(70,53,687,12,10,ToughDefence,-),Randomize(off)
+    AddUnit(70,53,687,12,10,WaitForContact,-),Randomize(off)
     AddUnit(71,53,2044,12,10,WaitForContact,-),Randomize(off)
     AddUnit(72,53,1882,12,10,WaitForContact,-),Randomize(off)
     AddUnit(73,68,1881,12,1,WaitForContact,-),Randomize(off)
     AddUnit(74,68,1468,12,1,WaitForContact,-),Randomize(off)
     AddUnit(75,44,1536,12,10,WaitForContact,-),Randomize(off)
     AddUnit(76,44,2079,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(77,44,1893,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(77,44,1928,12,10,WaitForContact,-),Randomize(off)
     AddUnit(78,44,721,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(79,62,1926,12,20,WaitForContact,-),Randomize(off)
+    AddUnit(79,62,1965,12,20,WaitForContact,-),Randomize(off)
     AddUnit(80,62,754,12,20,WaitForContact,-),Randomize(off)
     AddUnit(81,62,1915,12,20,WaitForContact,-),Randomize(off)
     AddUnit(82,62,1501,12,20,WaitForContact,-),Randomize(off)
@@ -46,10 +46,14 @@ MissionData {
     AddUnit(93,65,1433,12,1,WaitForContact,-),Randomize(off)
     AddUnit(94,65,1400,12,1,WaitForContact,-),Randomize(off)
     AddUnit(95,56,1942,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(96,56,1975,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(97,56,1894,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(98,56,1927,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(99,65,619,1,1,WaitForContact,-),Randomize(off)
+    AddUnit(96,56,1964,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(97,56,1963,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(98,65,619,1,1,WaitForContact,-),Randomize(off)
+    AddUnit(99,58,2579,1,10,NormalUnit,-),Randomize(off)
+    AddSpecialEvent(SeePlace,1674,1,100%)
+    AddSpecialEvent(SeePlace,620,2,100%)
+    AddSpecialEvent(SeePlace,1825,3,100%)
+    AddSpecialEvent(SeePlace,1672,4,100%)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(366,400,401,433,434,435,467,468,469,470)
     AddStartSquare(500,501,502,503,504,534,535,536,537,538)
@@ -58,6 +62,74 @@ MissionData {
     AddStartSquare(639,640,641,670,671,672,673,674,675,704)
     AddStartSquare(705,706,707,708,739,740,741,742,773,774)
     AddStartSquare(775,808,809,842)
+}
+
+;AddSpecialEvent(SeePlace,1674,1,100%):
+EventData(1) {
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,2076,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,2110,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,2144,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1906,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1872,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1940,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,620,2,100%):
+EventData(2) {
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,275,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,309,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,342,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,376,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,409,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,274,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,308,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,341,01,10,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,1825,3,100%):
+EventData(3) {
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,2511,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,2545,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,2613,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,2578,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,2612,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,2611,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,2646,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,2544,01,10,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,1672,4,100%):
+EventData(4) {
+    ;Golem
+    AddSpecialUnit(EnemyUnit,44,1704,01,10,-),Randomize(off)
+    ;Golem
+    AddSpecialUnit(EnemyUnit,44,1738,01,10,-),Randomize(off)
+    ;Nekromant
+    AddSpecialUnit(EnemyUnit,69,1771,01,1,-),Randomize(off)
+    ;Nekromant
+    AddSpecialUnit(EnemyUnit,69,1805,01,1,-),Randomize(off)
 }
 
 MissionParameters {

@@ -53,8 +53,8 @@ LevelInit {
     Territory(20,m08_20a,m08_20,none)
     DefineStrategicPoints(20,0,0)
 
-    AttackUnits(39,40,47,44,45,54,62,58)
-    AttackSpecialUnits(68,71,64,63,65)
+    AttackUnits(39,40,47,44,45,54,62,58,65,63)
+    AttackSpecialUnits(68,71,64)
     AttackFlags(38,46,12,12,20,6)
 
     LevelMusic(mus00)
@@ -233,7 +233,7 @@ Event(6) {
     AbsTime(9,10)
     EventText(E08_0006)
     Army(39,39,39,39,39,39,39,39,39,39)
-    Army(74,74,74,74,74,74,74,74,74,77)
+    Army(74,74,74,74,74,74,74,74,74,74)
     Army(38,38,38,38,38,38,38,38,38,38)
     Army(38,38,38,38,38,38,38,38,38,38)
     ;Wizard
