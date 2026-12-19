@@ -214,3 +214,11 @@
 ;[52] - Lich
 8-LIC_HI
 8-LIC_DE
+
+;[53] - Zombie
+8-ZOM_HI
+8-ZOM_DE
+
+;[54] - Troll
+8-TRO_HI
+8-TRO_DE

@@ -596,3 +596,15 @@
 8-LIC_HT
 8-LIC_HT
 8-LIC_HT
+
+;[98] - CFG Zombie (light)
+8-ZOM_GA
+#
+#
+#
+
+;[99] - CFG Zombie (armor)
+8-ZOM_AL
+8-SVIH2
+8-ZOM_AT
+#

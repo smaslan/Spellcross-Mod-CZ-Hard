@@ -31,6 +31,7 @@ class PATH
 	MOD_COMMON=%DMOD%\COMMON;
 	MOD_COMMON_CZ=%DMOD%\COMMON_CZ;
 	MOD_COMMON_MENU=%DMOD%\COMMON_MENU;
+	MOD_COMMON_UNITS=%DMOD%\COMMON_UNITS;
 	MOD_HARD_MIS=%DMOD%\HARD_MISSIONS;
         MOD_T11=%DMOD%\T11;
         MOD_T11_TREES=%DMOD%\T11_TREES;
@@ -125,6 +126,7 @@ class COMMON.FS
 	replace=1;         // overwrite existing
 	add(%COMMON%);     // add all original game data
 	add(%MOD_COMMON%); // add all mod data
+	add(%MOD_COMMON_UNITS%); // add units stuff
 	if(%VER% == "ENG" && %LANG% == 1) add(%MOD_COMMON_CZ%); // add czech translations to EN engine
 	if(%VER% == "ENG") add(%MOD_COMMON_MENU%); // add czech menus to EN engine
         if(%HARD% == 1) add(%MOD_HARD_MIS%); // override by hard missions
