@@ -136,15 +136,15 @@ class COMMON.FS
 	if(%NOSPLASH%) rem(JRC_LOGO.LZ);
 
         // override base units definitions depending on game level
-	if(%LEVEL% >= 5 && %BOOST%) copyunits(%MOD_COMMON%,JEDNO_L5.DEF); // level dependent boosted units
-	if(%LEVEL% >= 6 && %BOOST%) copyunits(%MOD_COMMON%,JEDNO_L6.DEF); // level dependent boosted units
-	if(%LEVEL% >= 7 && %BOOST%) copyunits(%MOD_COMMON%,JEDNO_L7.DEF); // level dependent boosted units
-	if(%LEVEL% >= 8 && %BOOST%) copyunits(%MOD_COMMON%,JEDNO_L8.DEF); // level dependent boosted units
-	if(%LEVEL% >= 9 && %BOOST%) copyunits(%MOD_COMMON%,JEDNO_L9.DEF); // level dependent boosted units
-	if(%LEVEL% >= 10 && %BOOST%) copyunits(%MOD_COMMON%,JEDN_L10.DEF); // level dependent boosted units
+	if(%LEVEL% >= 5 && %BOOST%) copyunits(%MOD_COMMON_UNITS%,JEDNO_L5.DEF); // level dependent boosted units
+	if(%LEVEL% >= 6 && %BOOST%) copyunits(%MOD_COMMON_UNITS%,JEDNO_L6.DEF); // level dependent boosted units
+	if(%LEVEL% >= 7 && %BOOST%) copyunits(%MOD_COMMON_UNITS%,JEDNO_L7.DEF); // level dependent boosted units
+	if(%LEVEL% >= 8 && %BOOST%) copyunits(%MOD_COMMON_UNITS%,JEDNO_L8.DEF); // level dependent boosted units
+	if(%LEVEL% >= 9 && %BOOST%) copyunits(%MOD_COMMON_UNITS%,JEDNO_L9.DEF); // level dependent boosted units
+	if(%LEVEL% >= 10 && %BOOST%) copyunits(%MOD_COMMON_UNITS%,JEDN_L10.DEF); // level dependent boosted units
 	// copy selected units by base definitions
 	ALLIANCE_LIST={0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;73;79;80;87;90};
-	copyunits(%MOD_COMMON%,JEDNOTKY.DEF,%ALLIANCE_LIST%);
+	copyunits(%MOD_COMMON_UNITS%,JEDNOTKY.DEF,%ALLIANCE_LIST%);
 
 	// upgrade groups hack to block visibility of encountered units
 	if(%LEVEL% < 3) upgroups(Transport,REM,18); // remove M113
