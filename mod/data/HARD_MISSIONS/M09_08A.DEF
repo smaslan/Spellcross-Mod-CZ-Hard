@@ -3,7 +3,7 @@ MissionData {
     AddUnit(50,88,1167,12,1,WaitForContact,Tasoth),Randomize(off)
     AddUnit(51,67,1207,0,1,WaitForContact,-),Randomize(off)
     AddUnit(52,67,1127,0,1,WaitForContact,-),Randomize(off)
-    AddUnit(53,67,1087,0,1,WaitForContact,-),Randomize(off)
+    AddUnit(53,67,1045,0,1,WaitForContact,-),Randomize(off)
     AddUnit(54,45,2136,0,20,WaitForContact,-),Randomize(off)
     AddUnit(55,45,2176,0,20,WaitForContact,-),Randomize(off)
     AddUnit(56,45,2217,0,20,WaitForContact,-),Randomize(off)
@@ -17,9 +17,9 @@ MissionData {
     AddUnit(64,62,2209,0,20,WaitForContact,-),Randomize(off)
     AddUnit(65,62,2168,0,20,WaitForContact,-),Randomize(off)
     AddUnit(66,62,2129,0,20,WaitForContact,-),Randomize(off)
-    AddUnit(67,62,1220,0,20,WaitForContact,-),Randomize(off)
-    AddUnit(68,62,1181,0,20,WaitForContact,-),Randomize(off)
-    AddUnit(69,62,1140,0,20,WaitForContact,-),Randomize(off)
+    AddUnit(67,62,1539,0,20,WaitForContact,-),Randomize(off)
+    AddUnit(68,62,1740,0,20,WaitForContact,-),Randomize(off)
+    AddUnit(69,62,899,0,20,WaitForContact,-),Randomize(off)
     AddUnit(70,62,807,0,20,WaitForContact,-),Randomize(off)
     AddUnit(71,62,848,0,20,WaitForContact,-),Randomize(off)
     AddUnit(72,42,2019,0,100,WaitForContact,-),Randomize(off)
@@ -32,24 +32,26 @@ MissionData {
     AddUnit(79,42,1206,0,100,WaitForContact,-),Randomize(off)
     AddUnit(80,42,1166,0,100,WaitForContact,-),Randomize(off)
     AddUnit(81,42,2167,0,100,WaitForContact,-),Randomize(off)
-    AddUnit(82,62,1141,0,20,WaitForContact,-),Randomize(off)
+    AddUnit(82,62,1140,0,20,WaitForContact,-),Randomize(off)
     AddUnit(83,62,2169,0,20,WaitForContact,-),Randomize(off)
     AddUnit(84,67,1247,0,1,WaitForContact,-),Randomize(off)
     AddUnit(85,67,1287,0,1,WaitForContact,-),Randomize(off)
-    AddUnit(86,67,1088,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(86,67,1009,12,1,WaitForContact,-),Randomize(off)
     AddUnit(87,67,1168,12,1,WaitForContact,-),Randomize(off)
     AddUnit(88,67,1248,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(89,67,1047,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(90,67,1046,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(91,67,1286,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(92,67,1246,12,1,WaitForContact,-),Randomize(off)
-    AddUnit(93,67,1086,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(89,67,849,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(90,67,766,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(91,67,1406,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(92,67,1365,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(93,67,806,12,1,WaitForContact,-),Randomize(off)
     AddUnit(94,62,767,12,20,WaitForContact,-),Randomize(off)
     AddUnit(95,45,627,12,20,WaitForContact,-),Randomize(off)
     AddUnit(96,45,666,12,20,WaitForContact,-),Randomize(off)
     AddUnit(97,42,1100,12,100,WaitForContact,-),Randomize(off)
     AddUnit(98,42,1139,12,100,WaitForContact,-),Randomize(off)
-    AddSpecialEvent(SeeUnit,50,1,100%)
+    AddSpecialEvent(SeePlace,968,1,100%)
+    AddSpecialEvent(SeePlace,1125,2,100%)
+    AddSpecialEvent(SeeUnit,50,3,100%)
     AddMissionObjective(DestroyUnit,50,Zab¡t Tasotha)
     AddMissionObjective(DestroyObject,928,Zni‡it element port lu)
     AddMissionObjective(DestroyObject,1007,Zni‡it element port lu)
@@ -63,8 +65,40 @@ MissionData {
     AddStartSquare(1636,1674,1675,1676,1714,1715,1716,1755,1756,1795)
 }
 
-;AddSpecialEvent(SeeUnit,50,1,100%):
+;AddSpecialEvent(SeePlace,968,1,100%):
 EventData(1) {
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,802,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,762,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,721,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,882,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,842,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,801,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,881,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,922,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,961,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,1125,2,100%):
+EventData(2) {
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,2364,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,2323,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,2363,01,20,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeeUnit,50,3,100%):
+EventData(3) {
     EventText(U0908_00)
 }
 

@@ -49,6 +49,7 @@ MissionData {
     AddUnit(96,44,1448,12,10,WaitForContact,-),Randomize(off)
     AddUnit(97,65,465,12,1,WaitForContact,-),Randomize(off)
     AddUnit(98,70,1535,12,1,WaitForContact,-),Randomize(off)
+    AddSpecialEvent(SeePlace,1072,1,100%)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(2532,2575,2576,2619,2620,2621,2662,2663,2664,2665)
     AddStartSquare(2706,2707,2708,2709,2710,2749,2750,2751,2752,2753)
@@ -56,6 +57,44 @@ MissionData {
     AddStartSquare(2841,2842,2843,2883,2884,2885,2886,2887,2888,2927)
     AddStartSquare(2928,2929,2930,2931,2932,2972,2973,2974,2975,2976)
     AddStartSquare(3016,3017,3018,3019,3061,3062,3063)
+}
+
+;AddSpecialEvent(SeePlace,1072,1,100%):
+EventData(1) {
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,401,01,1,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,489,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,444,01,10,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,488,01,20,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,576,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,707,01,10,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,663,01,10,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,662,01,1,-),Randomize(off)
+    ;Elven masters
+    AddSpecialUnit(EnemyUnit,58,618,01,10,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,575,01,20,-),Randomize(off)
+    ;Fortress of terror
+    AddSpecialUnit(EnemyUnit,65,531,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,443,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,487,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,530,01,1,-),Randomize(off)
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,399,01,1,-),Randomize(off)
+    ;Wizard
+    AddSpecialUnit(EnemyUnit,68,442,01,1,-),Randomize(off)
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,486,01,1,-),Randomize(off)
 }
 
 MissionParameters {

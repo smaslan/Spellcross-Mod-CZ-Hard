@@ -52,6 +52,7 @@ MissionData {
     AddUnit(98,70,888,12,1,WaitForContact,-),Randomize(auto)
     AddUnit(99,67,1169,12,1,WaitForContact,-),Randomize(off)
     AddSpecialEvent(SeePlace,1724,1,100%)
+    AddSpecialEvent(SeePlace,1552,2,100%)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(1843,1886,1887,1930,1931,1973,1974,1975,2017,2018)
     AddStartSquare(2019,2060,2061,2062,2063,2104,2105,2106,2107,2147)
@@ -83,6 +84,24 @@ EventData(1) {
     AddSpecialUnit(EnemyUnit,53,1014,12,10,-),Randomize(auto)
     ;Mechanical Tower
     AddSpecialUnit(EnemyUnit,53,1058,12,10,-),Randomize(auto)
+}
+
+;AddSpecialEvent(SeePlace,1552,2,100%):
+EventData(2) {
+    ;Dragon
+    AddSpecialUnit(EnemyUnit,64,842,01,1,-),Randomize(off)
+    ;Dragon
+    AddSpecialUnit(EnemyUnit,64,798,01,1,-),Randomize(off)
+    ;Dragon
+    AddSpecialUnit(EnemyUnit,64,754,01,1,-),Randomize(off)
+    ;Dragon
+    AddSpecialUnit(EnemyUnit,64,797,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,840,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,795,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,883,01,1,-),Randomize(off)
 }
 
 MissionParameters {

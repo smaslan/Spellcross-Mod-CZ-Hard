@@ -46,6 +46,11 @@ MissionData {
     AddUnit(93,68,3026,12,1,WaitForContact,-),Randomize(off)
     AddUnit(94,68,356,12,1,WaitForContact,-),Randomize(off)
     AddUnit(95,68,401,12,1,WaitForContact,-),Randomize(off)
+    AddUnit(96,70,566,1,1,WaitForContact,-),Randomize(off)
+    AddUnit(97,70,655,1,1,WaitForContact,-),Randomize(off)
+    AddUnit(98,62,524,1,20,WaitForContact,-),Randomize(off)
+    AddSpecialEvent(SeePlace,557,1,100%)
+    AddSpecialEvent(SeePlace,2003,2,100%)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(2468,2512,2513,2555,2556,2557,2599,2600,2601,2602)
     AddStartSquare(2642,2643,2644,2645,2646,2686,2687,2688,2689,2690)
@@ -53,6 +58,32 @@ MissionData {
     AddStartSquare(2777,2778,2817,2818,2819,2820,2821,2862,2863,2864)
     AddStartSquare(2865,2905,2906,2907,2908,2950,2951,2952,2993,2994)
     AddStartSquare(2995)
+}
+
+;AddSpecialEvent(SeePlace,557,1,100%):
+EventData(1) {
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,391,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,435,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,436,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,479,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,480,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,523,01,20,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,2003,2,100%):
+EventData(2) {
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,3072,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,3027,01,20,-),Randomize(off)
+    ;Hell Cavalry
+    AddSpecialUnit(EnemyUnit,62,3071,01,20,-),Randomize(off)
 }
 
 MissionParameters {

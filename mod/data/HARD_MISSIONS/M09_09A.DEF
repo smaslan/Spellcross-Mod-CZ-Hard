@@ -15,42 +15,48 @@ MissionData {
     AddUnit(62,40,888,0,100,ToughDefence,-),Randomize(off)
     AddUnit(63,40,800,0,100,ToughDefence,-),Randomize(off)
     AddUnit(64,40,2121,0,100,ToughDefence,-),Randomize(off)
-    AddUnit(65,40,1498,0,100,WaitForContact,-),Randomize(off)
-    AddUnit(66,40,1411,0,100,WaitForContact,-),Randomize(off)
-    AddUnit(67,40,706,0,100,ToughDefence,-),Randomize(off)
-    AddUnit(68,44,970,0,10,NormalUnit,-),Randomize(off)
-    AddUnit(69,44,971,0,10,NormalUnit,-),Randomize(off)
-    AddUnit(70,44,972,0,10,NormalUnit,-),Randomize(off)
-    AddUnit(71,44,927,0,10,NormalUnit,-),Randomize(off)
-    AddUnit(72,44,928,0,10,NormalUnit,-),Randomize(off)
-    AddUnit(73,68,883,0,1,NormalUnit,-),Randomize(off)
-    AddUnit(74,70,839,0,1,NormalUnit,-),Randomize(off)
-    AddUnit(75,58,2660,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(76,58,2483,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(77,58,2396,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(78,58,2220,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(79,58,2307,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(80,58,2138,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(81,58,2226,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(82,58,2313,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(83,58,2706,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(84,58,424,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(85,58,512,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(86,58,467,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(87,58,379,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(88,58,423,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(89,60,378,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(90,60,466,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(91,60,511,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(92,60,555,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(93,60,600,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(94,58,708,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(95,58,754,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(96,58,799,0,10,WaitForContact,-),Randomize(off)
-    AddUnit(97,49,989,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(98,49,2091,12,10,WaitForContact,-),Randomize(off)
-    AddUnit(99,49,845,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(65,40,1411,0,100,WaitForContact,-),Randomize(off)
+    AddUnit(66,40,706,0,100,ToughDefence,-),Randomize(off)
+    AddUnit(67,44,970,0,10,NormalUnit,-),Randomize(off)
+    AddUnit(68,44,971,0,10,NormalUnit,-),Randomize(off)
+    AddUnit(69,44,972,0,10,NormalUnit,-),Randomize(off)
+    AddUnit(70,44,927,0,10,NormalUnit,-),Randomize(off)
+    AddUnit(71,44,928,0,10,NormalUnit,-),Randomize(off)
+    AddUnit(72,68,883,0,1,NormalUnit,-),Randomize(off)
+    AddUnit(73,70,839,0,1,NormalUnit,-),Randomize(off)
+    AddUnit(74,58,2315,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(75,58,2401,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(76,58,2181,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(77,58,2138,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(78,58,2226,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(79,58,2313,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(80,58,2399,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(81,58,424,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(82,58,467,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(83,58,379,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(84,58,423,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(85,60,466,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(86,60,511,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(87,60,555,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(88,60,600,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(89,58,708,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(90,58,754,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(91,58,799,0,10,WaitForContact,-),Randomize(off)
+    AddUnit(92,49,989,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(93,49,2091,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(94,49,845,12,10,WaitForContact,-),Randomize(off)
+    AddUnit(95,54,3038,1,10,ToughDefence,-),Randomize(off)
+    AddUnit(96,49,2993,1,10,ToughDefence,-),Randomize(off)
+    AddUnit(97,49,3038,1,10,ToughDefence,-),Randomize(off)
+    AddUnit(98,71,618,1,1,ToughDefence,-),Randomize(off)
+    AddUnit(99,71,2993,1,1,ToughDefence,-),Randomize(off)
     AddSpecialEvent(SeePlace,801,1,100%)
+    AddSpecialEvent(SeePlace,2003,2,100%)
+    AddSpecialEvent(SeePlace,901,3,100%)
+    AddSpecialEvent(SeePlace,2034,4,100%)
+    AddSpecialEvent(SeePlace,2697,5,100%)
+    AddSpecialEvent(SeePlace,663,6,100%)
+    AddSpecialEvent(SeePlace,1455,7,100%)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(610,653,654,697,698,699,740,741,742,743)
     AddStartSquare(784,785,786,787,788,827,828,829,830,831)
@@ -81,6 +87,80 @@ EventData(1) {
     AddSpecialUnit(EnemyUnit,65,2687,12,1,-),Randomize(off)
     ;Magician
     AddSpecialUnit(EnemyUnit,70,2776,12,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,2003,2,100%):
+EventData(2) {
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1058,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1014,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1057,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1102,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,901,3,100%):
+EventData(3) {
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,794,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,750,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,793,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,838,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,2034,4,100%):
+EventData(4) {
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,2158,01,1,-),Randomize(off)
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,2113,01,1,-),Randomize(off)
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,2201,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,2697,5,100%):
+EventData(5) {
+    ;Golem
+    AddSpecialUnit(EnemyUnit,44,2995,01,10,-),Randomize(off)
+    ;Golem
+    AddSpecialUnit(EnemyUnit,44,2907,01,10,-),Randomize(off)
+    ;Golem
+    AddSpecialUnit(EnemyUnit,44,2951,01,10,-),Randomize(off)
+    ;Fortress of terror
+    AddSpecialUnit(EnemyUnit,65,2950,01,1,-),Randomize(off)
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,2994,01,1,-),Randomize(off)
+    ;Golem
+    AddSpecialUnit(EnemyUnit,44,3039,01,10,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,2817,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,2862,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,663,6,100%):
+EventData(6) {
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,617,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,662,01,1,-),Randomize(off)
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,574,01,1,-),Randomize(off)
+    ;Magician
+    AddSpecialUnit(EnemyUnit,70,705,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,1455,7,100%):
+EventData(7) {
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1321,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,1409,01,1,-),Randomize(off)
 }
 
 MissionParameters {

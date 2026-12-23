@@ -50,6 +50,8 @@ MissionData {
     AddUnit(97,67,2436,12,1,NormalUnit,-),Randomize(off)
     AddUnit(98,67,2392,12,1,NormalUnit,-),Randomize(off)
     AddSpecialEvent(SeePlace,1079,1,100%)
+    AddSpecialEvent(SeePlace,2821,2,100%)
+    AddSpecialEvent(SeePlace,721,3,100%)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(1888,1932,1975,1976,2019,2020,2062,2063,2064,2106)
     AddStartSquare(2107,2108,2149,2150,2151,2152,2193,2194,2195,2196)
@@ -71,6 +73,42 @@ EventData(1) {
     AddSpecialUnit(EnemyUnit,45,3072,00,20,-),Randomize(off)
     ;Ghost
     AddSpecialUnit(EnemyUnit,45,3070,00,20,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,2821,2,100%):
+EventData(2) {
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,2906,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,2951,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,2950,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,3040,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,2995,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,2863,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,721,3,100%):
+EventData(3) {
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,534,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,490,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,533,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,578,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,577,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,621,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,620,01,1,-),Randomize(off)
+    ;Demon
+    AddSpecialUnit(EnemyUnit,67,665,01,1,-),Randomize(off)
 }
 
 MissionParameters {

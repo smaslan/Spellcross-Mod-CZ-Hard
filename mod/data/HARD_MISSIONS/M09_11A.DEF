@@ -23,13 +23,13 @@ MissionData {
     AddUnit(69,42,1082,0,100,WaitForContact,-),Randomize(auto)
     AddUnit(70,42,1039,0,100,WaitForContact,-),Randomize(auto)
     AddUnit(71,60,1081,0,10,WaitForContact,-),Randomize(auto)
-    AddUnit(72,42,521,0,100,NormalUnit,-),Randomize(auto)
-    AddUnit(73,42,522,0,100,NormalUnit,-),Randomize(auto)
-    AddUnit(74,42,523,0,100,NormalUnit,-),Randomize(auto)
-    AddUnit(75,62,478,0,20,NormalUnit,-),Randomize(auto)
-    AddUnit(76,42,477,0,100,NormalUnit,-),Randomize(auto)
-    AddUnit(77,60,434,0,10,NormalUnit,-),Randomize(auto)
-    AddUnit(78,67,435,0,1,NormalUnit,-),Randomize(auto)
+    AddUnit(72,42,1040,0,100,NormalUnit,-),Randomize(auto)
+    AddUnit(73,42,997,0,100,NormalUnit,-),Randomize(auto)
+    AddUnit(74,42,954,0,100,NormalUnit,-),Randomize(auto)
+    AddUnit(75,62,909,0,20,NormalUnit,-),Randomize(auto)
+    AddUnit(76,42,1041,0,100,NormalUnit,-),Randomize(auto)
+    AddUnit(77,60,866,0,10,NormalUnit,-),Randomize(auto)
+    AddUnit(78,67,910,0,1,NormalUnit,-),Randomize(auto)
     AddUnit(79,67,579,0,1,WaitForContact,-),Randomize(auto)
     AddUnit(80,67,796,0,1,WaitForContact,-),Randomize(auto)
     AddUnit(81,54,1545,0,10,WaitForContact,-),Randomize(auto)
@@ -53,6 +53,8 @@ MissionData {
     AddUnit(99,63,1548,12,10,WaitForContact,-),Randomize(off)
     AddSpecialEvent(SeePlace,1724,1,100%)
     AddSpecialEvent(SeePlace,1212,2,100%)
+    AddSpecialEvent(SeePlace,953,3,100%)
+    AddSpecialEvent(SeePlace,1552,4,100%)
     AddMissionObjective(DestroyAllUnits,Zni‡en¡ v¨ech jednotek)
     AddStartSquare(1843,1886,1887,1930,1931,1973,1974,1975,2017,2018)
     AddStartSquare(2019,2060,2061,2062,2063,2104,2105,2106,2107,2147)
@@ -118,6 +120,28 @@ EventData(2) {
     AddSpecialUnit(EnemyUnit,60,359,01,10,-),Randomize(off)
     ;Wizard
     AddSpecialUnit(EnemyUnit,68,447,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,953,3,100%):
+EventData(3) {
+    ;Dragon
+    AddSpecialUnit(EnemyUnit,64,363,01,1,-),Randomize(off)
+    ;Dragon
+    AddSpecialUnit(EnemyUnit,64,362,01,1,-),Randomize(off)
+    ;Dragon
+    AddSpecialUnit(EnemyUnit,64,407,01,1,-),Randomize(off)
+}
+
+;AddSpecialEvent(SeePlace,1552,4,100%):
+EventData(4) {
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,533,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,577,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,620,01,1,-),Randomize(off)
+    ;Conjurer
+    AddSpecialUnit(EnemyUnit,71,664,01,1,-),Randomize(off)
 }
 
 MissionParameters {
