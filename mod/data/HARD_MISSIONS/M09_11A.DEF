@@ -3,18 +3,18 @@ MissionData {
     AutoRandomizeRule(42,42,45)
     AddUnit(50,67,708,0,1,WaitForContact,-),Randomize(auto)
     AddUnit(51,67,578,0,1,WaitForContact,-),Randomize(auto)
-    AddUnit(52,60,754,0,10,WaitForContact,-),Randomize(auto)
-    AddUnit(53,60,710,0,10,WaitForContact,-),Randomize(auto)
+    AddUnit(52,60,798,0,10,WaitForContact,-),Randomize(auto)
+    AddUnit(53,60,799,0,10,WaitForContact,-),Randomize(auto)
     AddUnit(54,42,930,0,100,WaitForContact,-),Randomize(auto)
     AddUnit(55,42,712,0,100,WaitForContact,-),Randomize(auto)
     AddUnit(56,42,757,0,100,WaitForContact,-),Randomize(auto)
     AddUnit(57,42,974,0,100,WaitForContact,-),Randomize(auto)
     AddUnit(58,42,1018,0,100,WaitForContact,-),Randomize(auto)
     AddUnit(59,42,713,0,100,WaitForContact,-),Randomize(auto)
-    AddUnit(60,45,619,0,20,WaitForContact,-),Randomize(auto)
-    AddUnit(61,45,576,0,20,WaitForContact,-),Randomize(auto)
-    AddUnit(62,45,532,0,20,WaitForContact,-),Randomize(auto)
-    AddUnit(63,45,489,0,20,WaitForContact,-),Randomize(auto)
+    AddUnit(60,45,887,0,20,WaitForContact,-),Randomize(auto)
+    AddUnit(61,45,888,0,20,WaitForContact,-),Randomize(auto)
+    AddUnit(62,45,977,0,20,WaitForContact,-),Randomize(auto)
+    AddUnit(63,45,976,0,20,WaitForContact,-),Randomize(auto)
     AddUnit(64,67,1257,0,1,WaitForContact,-),Randomize(auto)
     AddUnit(65,67,1170,0,1,WaitForContact,-),Randomize(auto)
     AddUnit(66,42,1213,0,100,WaitForContact,-),Randomize(auto)
@@ -67,25 +67,25 @@ MissionData {
 ;AddSpecialEvent(SeePlace,1724,1,100%):
 EventData(1) {
     ;Ghost
-    AddSpecialUnit(EnemyUnit,45,398,00,20,-),Randomize(auto)
+    AddSpecialUnit(EnemyUnit,45,751,00,20,-),Randomize(auto)
     ;Ghost
-    AddSpecialUnit(EnemyUnit,45,441,00,20,-),Randomize(auto)
+    AddSpecialUnit(EnemyUnit,45,839,00,20,-),Randomize(auto)
     ;Ghost
-    AddSpecialUnit(EnemyUnit,45,355,00,20,-),Randomize(auto)
+    AddSpecialUnit(EnemyUnit,45,1103,00,20,-),Randomize(auto)
     ;Ghost
-    AddSpecialUnit(EnemyUnit,45,354,00,20,-),Randomize(auto)
+    AddSpecialUnit(EnemyUnit,45,794,00,20,-),Randomize(auto)
     ;Ghost
-    AddSpecialUnit(EnemyUnit,45,353,00,20,-),Randomize(auto)
+    AddSpecialUnit(EnemyUnit,45,882,00,20,-),Randomize(auto)
     ;Golem
-    AddSpecialUnit(EnemyUnit,44,529,12,10,-),Randomize(auto)
+    AddSpecialUnit(EnemyUnit,44,663,12,10,-),Randomize(auto)
     ;Golem
     AddSpecialUnit(EnemyUnit,44,486,12,10,-),Randomize(auto)
     ;Golem
     AddSpecialUnit(EnemyUnit,44,442,12,10,-),Randomize(auto)
     ;Golem
-    AddSpecialUnit(EnemyUnit,44,399,12,10,-),Randomize(auto)
+    AddSpecialUnit(EnemyUnit,44,1146,12,10,-),Randomize(auto)
     ;Black Anjels
-    AddSpecialUnit(EnemyUnit,49,400,12,10,-),Randomize(auto)
+    AddSpecialUnit(EnemyUnit,49,532,12,10,-),Randomize(auto)
     ;Wizard
     AddSpecialUnit(EnemyUnit,68,443,12,1,-),Randomize(auto)
     ;Fortress of terror
@@ -99,37 +99,37 @@ EventData(1) {
 ;AddSpecialEvent(SeePlace,1212,2,100%):
 EventData(2) {
     ;Slizoid
-    AddSpecialUnit(EnemyUnit,60,356,01,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,60,446,01,10,-),Randomize(off)
     ;Wizard
-    AddSpecialUnit(EnemyUnit,68,444,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,68,496,01,1,-),Randomize(off)
     ;Golem
-    AddSpecialUnit(EnemyUnit,44,401,01,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,44,535,01,10,-),Randomize(off)
     ;Fortress of terror
-    AddSpecialUnit(EnemyUnit,65,357,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,65,580,01,1,-),Randomize(off)
     ;Wizard
-    AddSpecialUnit(EnemyUnit,68,445,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,68,497,01,1,-),Randomize(off)
     ;Golem
-    AddSpecialUnit(EnemyUnit,44,402,01,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,44,493,01,10,-),Randomize(off)
     ;Fortress of terror
-    AddSpecialUnit(EnemyUnit,65,358,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,65,536,01,1,-),Randomize(off)
     ;Wizard
-    AddSpecialUnit(EnemyUnit,68,446,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,68,540,01,1,-),Randomize(off)
     ;Golem
-    AddSpecialUnit(EnemyUnit,44,403,01,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,44,492,01,10,-),Randomize(off)
     ;Slizoid
-    AddSpecialUnit(EnemyUnit,60,359,01,10,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,60,448,01,10,-),Randomize(off)
     ;Wizard
-    AddSpecialUnit(EnemyUnit,68,447,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,68,452,01,1,-),Randomize(off)
 }
 
 ;AddSpecialEvent(SeePlace,953,3,100%):
 EventData(3) {
     ;Dragon
-    AddSpecialUnit(EnemyUnit,64,363,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,64,451,01,1,-),Randomize(off)
     ;Dragon
-    AddSpecialUnit(EnemyUnit,64,362,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,64,450,01,1,-),Randomize(off)
     ;Dragon
-    AddSpecialUnit(EnemyUnit,64,407,01,1,-),Randomize(off)
+    AddSpecialUnit(EnemyUnit,64,495,01,1,-),Randomize(off)
 }
 
 ;AddSpecialEvent(SeePlace,1552,4,100%):
